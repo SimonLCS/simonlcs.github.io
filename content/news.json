@@ -7,7 +7,7 @@
     "description": "Our paper Intrinsic decomposition and editing of 3D Gaussian splats has been accepted at PACMCGIT.",
     "links": [
       {
-        "label": "HAL version",
+        "label": "Author version",
         "url": "https://hal.science/hal-05602203v1"
       }
     ]
@@ -20,7 +20,7 @@
     "description": "Our paper A Discrete Polydisperse Anisotropic BSDF Model based on the Micrograin Framework has been accepted in Computer Graphics Forum.",
     "links": [
       {
-        "label": "HAL version",
+        "label": "Author version",
         "url": "https://hal.science/hal-05574460v2"
       }
     ]
@@ -59,7 +59,7 @@
     "description": "A Micrograin Formalism for the Rendering of Porous Materials is available online.",
     "links": [
       {
-        "label": "HAL version",
+        "label": "Author version",
         "url": "https://theses.hal.science/tel-04904484"
       }
     ]
